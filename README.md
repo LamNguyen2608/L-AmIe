@@ -5,9 +5,9 @@
 ![Protocol](https://img.shields.io/badge/protocol-MCP_|_WebSocket_|_MIDI-success.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
-**L'AmIe** (a play on the French word for "friend") is an edge-to-cloud bridge that allows Large Language Models to autonomously interact with local Digital Audio Workstations (DAWs) like FL Studio. 
+**L'AmIe** (a play on the French word for "friend" and my name Lam) is an edge-to-cloud bridge that allows Large Language Models agents to autonomously interact with local Digital Audio Workstations (DAWs) like FL Studio. I envisage this to be the very first stone in a whole AI Agent ecosystem that allows users to accompany in the process of "Generating" something, not just as a boss who approves things.
 
-By treating music production as a robust data pipeline, L'AmIe removes the technical friction of audio engineering. It utilizes a **Directed Acyclic Graph (DAG)** for state management, allowing an AI agent to execute precise, non-destructive mixing and mastering tasks. This project bridges the gap between raw creative passion and professional-grade technical execution, democratizing access to high-level music production.
+Music Producing has been around in my mind for a long time. As a music lover who tells story (or simply deposit his past with nuanced emotions through the notes), I have always wanted to produce my own music. However, with a lack of professional music production expertise, it created much friction to create a song that could be published. By treating music production as a robust data pipeline, L'AmIe removes the technical friction of audio engineering. It utilizes a **Directed Acyclic Graph (DAG)** for state management, allowing an AI agent to execute precise, non-destructive mixing and mastering tasks. This project bridges the gap between raw creative passion and professional-grade technical execution, democratizing access to high-level music production.
 
 ---
 
